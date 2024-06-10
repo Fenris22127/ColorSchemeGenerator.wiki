@@ -5,6 +5,7 @@ To find out if or what version of Java you have installed, check [here](#).
 
 For a step-by-step guide on how to install Java, click [here](#].
 
+
 # What file types are accepted?
 The program currently accepts the following file types:
 * Portable Network Graphics (.png)
