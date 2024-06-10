@@ -1,0 +1,1 @@
+&copy; Elisa Johanna Woelk, 2024
