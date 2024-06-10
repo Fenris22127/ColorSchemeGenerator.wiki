@@ -12,55 +12,70 @@ The PDF file created by the program can be downloaded manually or automatically 
 <img src="https://github.com/Fenris22127/ColorSchemeGenerator/assets/114744247/16e0a2d6-68f4-4790-9fce-85563292e15b" alt="Overview over page 4" width="500">
 
 ## Meta Data
-### 1 — File name
+**1 — File name**
+
 The file name and extension of the chosen image as displayed in the file explorer.
 
-### 2 — Image
+**2 — Image**
+
 The image chosen by the user that is used to generate the colour scheme.
 
-### 3 — Colour Scheme
+**3 — Colour Scheme**
+
 The colour scheme generated from the image along with the colour codes in HEX, RGB and HSB.
 
-### 4 — Colour Wheel
+**4 — Colour Wheel**
+
 Shows the main colours of the colour scheme in a colour wheel.
 
-### 5 — Averages of colour scheme
+**5 — Averages of colour scheme**
+
 Shows the average colour, whether the colours are saturated or unsaturated on average along the average saturation and 
 whether the colours are bright or dark on average along the average brightness.
 
-### 6 — Metadata of image
+**6 — Metadata of image**
+
 Shows the metadata of the image, if available.
 
-#### 6.1 — File name
+**6.1 — File name**
+
 The display name of the file, which is also displayed in the file explorer. The file title set in the details tab of 
 the file properties may differ.
 
-#### 6.2 — File type
+**6.2 — File type**
+
 Shows you the file type of your file. This is either a "JPG"/"JPEG" (no difference) or a "PNG" since the program only 
 accepts files of that type.
 
-#### 6.3 — File size
+**6.3 — File size**
+
 Shows the file size in the appropriate unit, meaning it is within the 1 - 999.99 range of the unit, except for MB, 
 which is in the 0–999.99 range.
 
-#### 6.4 — Creation date
+**6.4 — Creation date**
+
 Shows the date and time of the creation of the file according to the time zone of the user.
 
-#### 6.5 — Last modified
+**6.5 — Last modified**
+
 Shows the date and time of the last modification of the file according to the time zone of the user. This includes 
 modifications that change the files' metadata, such as editing the name, owner or permissions.
 
-#### 6.6 — Last accessed
+**6.6 — Last accessed**
+
 Shows the date and time of the last time the file has been accessed, meaning it has been opened. This can mean the file 
 was opened by the user or a program.
 
-#### 6.7 — Height
+**6.7 — Height**
+
 Shows the height of the image in pixels. This value might change according to the rotation of the image.
 
-#### 6.8 — Width
+**6.8 — Width**
+
 Shows the width of the image in pixels. This value might change according to the rotation of the image.
 
-#### 6.9 — Colour Space
+**6.9 — Colour Space**
+
 A colour space is a range of colours on a spectrum that can be displayed visually.
 
 <picture>
@@ -86,10 +101,12 @@ Usually, the colour space name will contain an A somewhere, like in RGBA. <br>
 
 The boxes holding the colors can be moved around to create different colour spaces like the BGR colour space. This only means that the order of the boxes holding the colours is reversed. <br>
 
-### 6.10 — Colour components
+**6.10 — Colour components**
+
 Shows the number of colour components of the image. This includes red, green and blue, making for three colour components. If the image supports transparency, the alpha channel is counted as the fourth colour component.
 
-### 6.11 — Bit depth
+**6.11 — Bit depth**
+
 This shows the number of bits used to indicate the colour of a pixel. The higher the bit depth, the more bits (boxes) are used to store the colour. With more bits, gradual changes in colour can be displayed more accurately. 
 Bit depth is most notable when working with gradients as gradients will start showing clear steps in colour as the bit depth goes down. <br>
 
@@ -98,15 +115,18 @@ Bit depth is most notable when working with gradients as gradients will start sh
     <img src="https://github.com/Fenris22127/ColorSchemeGenerator/assets/114744247/358567a9-b1c3-4953-a638-658f18a05576" alt="A visualisation of bit depth with gradients" width="400">
 </picture><br>
 
-### 6.12 — Transparency
+**6.12 — Transparency**
+
 Shows, how the image supports transparency. If the image does not support transparency, this will be displayed 
 as "completely opaque". If transparency is supported, the image is either completely transparent or allows gradual 
 steps in transparency (value between 0 and 1). <br>
 
-### 6.13 — Alpha
+**6.13 — Alpha**
+
 Shows, whether the image supports transparency. If the image does not support transparency, this will be displayed as "Transparency not supported by colour model". If transparency is supported, this will be displayed as "Transparency supported by colour model". <br>
 
-### 6.14 — Alpha type
+**6.14 — Alpha type**
+
 Shows whether the alpha is premultiplied.
 This can easily be explained by this quick example,
 where we want to add a tree (image 1) to an image of a landscape (image 2).
