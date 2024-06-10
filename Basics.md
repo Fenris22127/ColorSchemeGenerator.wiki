@@ -1,10 +1,11 @@
-# What is the Color Scheme Generator?
-The Color Scheme Generator is a tool that enables users to upload an image and determine between one to six predominant colours from it. In addition, the average colour, saturation and brightness will be calculated, as well as the file's metadata. The user can also choose to have several colour harmonies calculated for each predominant colour.
+# What do I need to run this program?
+The program needs a Java Runtime Environment (JRE) to work properly. Most PCs have Java 8 installed, which is the version this program operates on.
+To find out if or what version of Java you have installed, check [here](#).
+For a step-by-step guide on how to install Java, click [here](#].
 
-The available colour harmonies are:
-* Complementary
-* Split-complementary
-* Analogous
-* Triadic
-* Tetradic
-* Monochromatic
+# What file types are accepted?
+The program currently accepts the following file types:
+* Portable Network Graphics (.png)
+* Joint Photographic Experts Group (.jpg/.jpeg)
+* Bitmaps (.bmp)
+* Graphics Interchange Format (.gif)
