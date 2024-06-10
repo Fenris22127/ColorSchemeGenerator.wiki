@@ -16,7 +16,7 @@ If the <code>.jar</code> file doesn't work or double-clicking it results in an e
 
 3. If nothing happens or your Java version is lower than 1.8.0, follow these steps described <a href="#installing-java">here</a> to update your Java version. If your Java version is higher than 1.8.0, you should be able to run the program without any issues.
 
-## Mac
+### Mac
 1. Open your Spotlight, search Terminal and open it.
 2. Type `java -version` and hit enter. You should see something like this:
 
